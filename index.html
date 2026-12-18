@@ -181,119 +181,6 @@
       .hero-sub { font-size: .8rem; letter-spacing: .08em; }
     }
 
-    /* ════════ NEWS ════════ */
-    .news-wrap {
-      padding: 64px 24px 0;
-      background: #fff;
-    }
-    .news {
-      max-width: 720px;
-      margin: 0 auto;
-      border: 1px solid var(--border);
-      border-top: 4px solid var(--green);
-      background: var(--green-pale);
-      padding: 36px 40px 40px;
-    }
-    .news-head {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin-bottom: 14px;
-    }
-    .news-label {
-      display: inline-block;
-      background: var(--green);
-      color: #fff;
-      font-size: .82rem;
-      font-weight: 700;
-      letter-spacing: .2em;
-      padding: 4px 16px;
-    }
-    .news-date {
-      font-size: .82rem;
-      letter-spacing: .08em;
-      color: var(--muted);
-    }
-    .news-title {
-      font-size: clamp(1.3rem, 3.6vw, 1.75rem);
-      font-weight: 700;
-      letter-spacing: .05em;
-      line-height: 1.5;
-      color: var(--text);
-      margin-bottom: 14px;
-    }
-    .news-lead {
-      font-size: clamp(.95rem, 2.1vw, 1.05rem);
-      color: #2a2a2a;
-      line-height: 2;
-      margin-bottom: 22px;
-    }
-    .news-deadline {
-      display: inline-block;
-      background: #fff;
-      border: 1px solid var(--green);
-      color: var(--green-deep);
-      font-weight: 700;
-      font-size: clamp(.95rem, 2.1vw, 1.05rem);
-      letter-spacing: .05em;
-      padding: 8px 20px;
-      margin-bottom: 24px;
-    }
-    .news-steps-title {
-      font-size: .9rem;
-      font-weight: 700;
-      letter-spacing: .1em;
-      color: var(--green-deep);
-      margin-bottom: 8px;
-    }
-    .news-steps {
-      list-style: none;
-      counter-reset: step;
-      margin-bottom: 28px;
-    }
-    .news-steps li {
-      counter-increment: step;
-      position: relative;
-      padding-left: 2.2em;
-      font-size: clamp(.92rem, 2vw, 1rem);
-      line-height: 1.9;
-      margin-bottom: 8px;
-    }
-    .news-steps li::before {
-      content: counter(step);
-      position: absolute;
-      left: 0; top: .2em;
-      width: 1.6em; height: 1.6em;
-      border-radius: 50%;
-      background: var(--green);
-      color: #fff;
-      font-size: .82rem;
-      line-height: 1.6em;
-      text-align: center;
-    }
-    .news-btn {
-      display: inline-block;
-      background: #06C755;
-      color: #fff;
-      font-weight: 700;
-      font-size: 1rem;
-      letter-spacing: .08em;
-      text-decoration: none;
-      padding: 14px 36px;
-      border-radius: 999px;
-      transition: opacity .2s;
-    }
-    .news-btn:hover { opacity: .85; }
-    .news-btn-wrap { text-align: center; }
-    .nowrap { display: inline-block; white-space: nowrap; }
-    .news-url {
-      display: block;
-      margin-top: 10px;
-      font-size: .8rem;
-      color: var(--muted);
-      word-break: break-all;
-    }
-
     /* ════════ LETTER ════════ */
     .letter-wrap {
       padding: 80px 24px 100px;
@@ -389,6 +276,11 @@
       display: block;
       margin-bottom: 24px;
     }
+    .contact-note {
+      font-size: clamp(.9rem, 2vw, 1rem);
+      color: var(--text);
+      margin-bottom: 20px;
+    }
     .contact-list {
       display: flex;
       flex-direction: column;
@@ -451,9 +343,6 @@
     /* ════════ RESPONSIVE ════════ */
     @media (max-width: 600px) {
       nav { padding: 0 18px; }
-      .news-wrap { padding: 32px 18px 0; }
-      .news { padding: 26px 20px 30px; }
-      .news-btn { display: block; padding: 14px 20px; }
       .letter-wrap { padding: 32px 18px 48px; }
       .letter-title { font-size: 1.4rem; }
       .letter-title-sub { margin-bottom: 28px; }
@@ -493,33 +382,6 @@
         <div class="hero-catch">Your Heart,<span class="sp-br"></span> My Heart</div>
         <div class="hero-sub">― 心を重ねて、共に生きる ―</div>
       </div>
-    </div>
-  </div>
-</div>
-
-<!-- News -->
-<div class="news-wrap" id="news">
-  <div class="news">
-    <div class="news-head">
-      <span class="news-label">お知らせ</span>
-      <span class="news-date">2026.10.25</span>
-    </div>
-
-    <h2 class="news-title">教材グッズ 再販のお知らせ</h2>
-    <p class="news-lead">教材グッズを再販することになりました。<br>お申し込みは公式LINEから受け付けております。</p>
-
-    <div class="news-deadline">申込締切：<span class="nowrap">2026年11月30日（月）まで</span></div>
-
-    <p class="news-steps-title">お申し込み方法</p>
-    <ol class="news-steps">
-      <li>公式LINEを友だち登録する</li>
-      <li>トーク画面下のメニューで「教材」をタップ<br>または「教材」とメッセージを送る</li>
-      <li>届いた申込フォームからお申し込みください</li>
-    </ol>
-
-    <div class="news-btn-wrap">
-      <a class="news-btn" href="https://lin.ee/ZDm5m0c" target="_blank" rel="noopener">公式LINEに登録する</a>
-      <span class="news-url">https://lin.ee/ZDm5m0c</span>
     </div>
   </div>
 </div>
@@ -564,6 +426,7 @@
 <div class="contact-strip" id="contact">
   <div class="contact-strip-inner">
     <span class="contact-strip-title">Contact</span>
+    <p class="contact-note">ご連絡の際は、公式LINEまたはメールにてお願いいたします。</p>
     <div class="contact-list">
       <div class="contact-item">
         <span class="c-label">公式 LINE</span>
@@ -572,10 +435,6 @@
       <div class="contact-item">
         <span class="c-label">メール</span>
         <a href="mailto:access.reading2018@gmail.com">access.reading2018@gmail.com</a>
-      </div>
-      <div class="contact-item">
-        <span class="c-label">電話</span>
-        <span>050-7114-4778</span>
       </div>
       <div class="contact-item">
         <span class="c-label">感情診断テスト</span>
